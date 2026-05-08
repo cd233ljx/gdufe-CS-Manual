@@ -209,8 +209,8 @@ extra:
   # 侧栏 AI 助手：后端必须把文档站 Origin 加入 CORS（如仅允许 localhost:3000，mkdocs 默认 8000 会被拦截）
   gdufe_ai:
     enabled: true
-    # 例: http://localhost:5001/api/external/chat
-    api_url: "http://localhost:5001/api/external/chat" 
+    # 例: http://81.71.156.230/api/external/chat
+    api_url: "http://81.71.156.230/api/external/chat" 
     api_key: ""
     title: "AI 助手"
     placeholder: "输入问题…"
